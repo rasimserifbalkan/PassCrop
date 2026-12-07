@@ -1,0 +1,8 @@
+-r requirements-dev.txt
+# Build machine only (araclar/imzala.py signs the exe with it; tests/test_butunluk.py signs a stand-in exe).
+# Manager's approval 2026-10-13. The product never imports it (tests/test_butunluk.py) and it is not in the
+# package (araclar/paket_listesi.txt; derle.py passes --nofollow-import-to=cryptography).
+# cryptography: Apache-2.0 OR BSD-3-Clause; cffi: MIT-0; pycparser: BSD-3-Clause.
+cryptography==50.0.2
+cffi==2.1.1
+pycparser==3.11

@@ -1,0 +1,175 @@
+[
+  {
+    "kod": "tr_biyometrik",
+    "tur": "belge",
+    "genislik_mm": 50,
+    "yukseklik_mm": 60,
+    "bas_mm": [32, 36],
+    "bas_hukum": "bilgi",
+    "bas_tanimi": "sac_bitimi_cene",
+    "bas_kaynak_sozu": "çene ucundan saçların başladığı bölgeye kadar",
+    "kullanim_notu": [
+      "Fotokopi, bilgisayarda çoğaltılan veya biyometrik olmayan fotoğraflar kabul edilmez.",
+      "Fotokopi, bilgisayarda çoğaltılan veya biyometrik olmayan fotoğraflar kabul edilmemektedir.",
+      "Fotokopi veya bilgisayarda çoğaltılan ve biyometrik olmayan fotoğraflar kabul edilmez.",
+      "5-Bu nedenle çektirmiş olduğunuz biyometrik fotoğrafların 35 mm x 45 mm ebadında kesilmemesi hususu fotoğrafçılara muhakkak hatırlatılması gerekmektedir.",
+      "14-Başörtülü fotoğraflarda yüz çene ucundan alına kadar görünür olmalı, yüzün üzerinde gölgeler oluşmamalıdır."
+    ],
+    "kullanim_durumu": "uyari",
+    "kullanim_tarama": "2026-10-13",
+    "kullanim_kaynak_url": [
+      "https://www.nvi.gov.tr/sss-kimlik-karti",
+      "https://www.nvi.gov.tr/sss-pasaport-hizmetleri",
+      "https://www.nvi.gov.tr/sss-surucu-belgeleri-hizmetleri"
+    ],
+    "kaynak_url": "https://www.nvi.gov.tr/istanbul/biyometrik-fotograf-nasil-olmalidir",
+    "kontrol_tarihi": "2026-10-12",
+    "kaynak_alinti": "2-Ebatı 50 mm X 60 mm, beyaz fonda ve desensiz olmalıdır. | 3-Fonda gölgeler oluşmamalıdır, kişi tarafından en son halini göstermesi bakımından son 6 (altı) ay içinde çekilmiş olmalıdır. | 6- Yüz, fotoğraf üzerinde ortalanmış olarak saç modeliyle birlikte tamamen görünür olmalıdır.",
+    "ek_kaynak_url": "https://kuveyt-be.mfa.gov.tr/Content/assets/consulate/images/localCache/1/ef866f94-8d9e-4a41-8356-4b8c778374e9.pdf",
+    "ek_kaynak_alinti": "Yüz kısmının yüksekliği 32 ile 36 mm arasında olacak, fotoğrafın yüzde 70 ile 80’ini kapsayacaktır."
+  },
+  {
+    "kod": "us_pasaport",
+    "tur": "belge",
+    "genislik_mm": 51,
+    "yukseklik_mm": 51,
+    "bas_mm": [25, 35],
+    "bas_hukum": "kural",
+    "bas_tanimi": "tepe",
+    "bas_kaynak_sozu": "from the bottom of the chin to the top of the head",
+    "kullanim_notu": [
+      "Do not change your photo using computer software, phone apps or filters, or artificial intelligence.",
+      "Printed on matte or glossy photo quality paper.",
+      "Do not submit photocopies or digitally-scanned photos."
+    ],
+    "kullanim_durumu": "uyari",
+    "kullanim_tarama": "2026-10-12",
+    "kaynak_url": "https://travel.state.gov/content/travel/en/passports/how-apply/photos.html",
+    "kontrol_tarihi": "2026-05-24",
+    "kaynak_alinti": "2 x 2 inches (51 x 51 mm) | Head must be between 1 -1 3/8 inches (25 - 35 mm) from the bottom of the chin to the top of the head | Use a white or off-white background without shadows, texture, or lines | Submit a recent photo taken in last 6 months | Take off your eyeglasses for your photo"
+  },
+  {
+    "kod": "gb_pasaport",
+    "tur": "belge",
+    "genislik_mm": 35,
+    "yukseklik_mm": 45,
+    "bas_mm": [29, 34],
+    "bas_hukum": "kural",
+    "bas_tanimi": "tepe",
+    "bas_kaynak_sozu": "from the crown of your head to your chin",
+    "kullanim_notu": [
+      "You need 2 identical printed photos if you are applying for a passport using a paper form.",
+      "printed to a professional standard",
+      "in colour on plain white photographic paper with no border",
+      "unaltered by computer software"
+    ],
+    "kullanim_durumu": "uyari",
+    "kullanim_tarama": "2026-10-12",
+    "kaynak_url": "https://www.gov.uk/photos-for-passports/photo-requirements",
+    "kontrol_tarihi": "2026-10-12",
+    "kaynak_alinti": "measure 45 millimetres (mm) high by 35mm wide | The image of you - from the crown of your head to your chin - must be between 29mm and 34mm high. | be taken against a plain cream or light grey background | Your photo must have been taken in the last month."
+  },
+  {
+    "kod": "fr_kimlik",
+    "tur": "belge",
+    "genislik_mm": 35,
+    "yukseklik_mm": 45,
+    "bas_mm": [32, 36],
+    "bas_hukum": "kural",
+    "bas_tanimi": "tepe_sac_haric",
+    "bas_kaynak_sozu": "du bas du menton au sommet du crâne (hors cheveux)",
+    "kullanim_notu": [
+      "La photo doit être prise par un professionnel habilité ou dans une cabine utilisant un système agréé par le ministère de l'intérieur.",
+      "Le fond blanc est interdit."
+    ],
+    "kullanim_durumu": "uyari",
+    "kullanim_tarama": "2026-10-12",
+    "kaynak_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10619",
+    "kontrol_tarihi": "2026-10-12",
+    "kaynak_alinti": "Largeur : 3,5 cm | Hauteur : 4,5 cm | Taille du visage : entre 3,2 et 3,6 cm (soit 70 à 80% de la photo), du bas du menton au sommet du crâne (hors cheveux) | Le fond doit être uni, de couleur claire (bleu clair ou gris clair par exemple). | La photo d'identité doit avoir été prise il y a moins de 6 mois et être ressemblante."
+  },
+  {
+    "kod": "ca_pasaport",
+    "tur": "belge",
+    "genislik_mm": 50,
+    "yukseklik_mm": 70,
+    "bas_mm": [31, 36],
+    "bas_hukum": "kural",
+    "bas_tanimi": "tepe",
+    "bas_kaynak_sozu": "from chin to crown (top of head)",
+    "kullanim_notu": [
+      "be taken in person by a commercial photographer or photo studio",
+      "be professionally printed on plain, high-quality photographic paper",
+      "We don’t accept photos printed at home or on heavyweight paper.",
+      "The photo must not be altered in any way.",
+      "You must submit 2 identical and unaltered photos with each passport application.",
+      "Get your guarantor to sign 1 of your photos"
+    ],
+    "kullanim_durumu": "uyari",
+    "kullanim_tarama": "2026-10-12",
+    "kaynak_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html",
+    "kontrol_tarihi": "2026-10-12",
+    "kaynak_alinti": "They must be 50 mm wide by 70 mm high (2 inches wide by 2¾ inches high). | The height of your face must measure between 31 mm (1¼ inches) and 36 mm (1⁷⁄₁₆ inches) from chin to crown (top of head). | This means that your photos must be taken no more than 6 months before the date you submit your application."
+  },
+  {
+    "kod": "au_pasaport",
+    "tur": "belge",
+    "genislik_mm": 35,
+    "yukseklik_mm": 45,
+    "bas_mm": [32, 36],
+    "bas_hukum": "kural",
+    "bas_tanimi": "tepe_sac_haric",
+    "bas_kaynak_sozu": "from top of head (not hair) to bottom of chin",
+    "kullanim_notu": [
+      "High resolution, good quality paper",
+      "REMEMBER: It is your responsibility to check that your passport photographs comply with Australian standards – just because the photo studio tells you that the photos are acceptable for Australian standards does not mean they are."
+    ],
+    "kullanim_durumu": "bilgi",
+    "kullanim_tarama": "2026-10-12",
+    "kaynak_url": "https://china.embassy.gov.au/bjng/consular2_3.html",
+    "kontrol_tarihi": "2026-10-12",
+    "kaynak_alinti": "Photo dimensions: at least 45mm high x 35mm wide (do NOT trim photos if bigger) | Head size: 32mm to 36mm from top of head (not hair) to bottom of chin. | Plain, light-coloured background"
+  },
+  {
+    "kod": "schengen_vize",
+    "tur": "belge",
+    "genislik_mm": 35,
+    "yukseklik_mm": 45,
+    "bas_mm": [31.5, 36],
+    "bas_hukum": "bilgi",
+    "bas_tanimi": "tepe_sac_haric",
+    "bas_kaynak_sozu": "crown (top of the head ignoring any hair)",
+    "kullanim_notu": [
+      "a photograph, scanned or taken at the time of application"
+    ],
+    "kullanim_durumu": "bilgi",
+    "kullanim_tarama": "2026-10-12",
+    "kaynak_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628",
+    "kontrol_tarihi": "2026-10-12",
+    "kaynak_alinti": "The technical requirements for the photograph shall be in accordance with the international standards as set out in the International Civil Aviation Organization (ICAO) document 9303 Part 1, 6th edition. | present a photograph in accordance with the standards set out in Regulation (EC) No 1683/95 or, where the VIS is operational pursuant to Article 48 of the VIS Regulation, in accordance with the standards set out in Article 13 of this Regulation;",
+    "ek_kaynak_url": "https://www.icao.int/Security/FAL/TRIP",
+    "ek_kaynak_alinti": "Submitted portraits should be 45.0 mm x 35.0 mm (1.77 in x 1.38 in) in dimension. | The crown-to-chin portion of the facial image shall be 70 to 80 per cent of the longest dimension defined for Zone V"
+  },
+  {
+    "kod": "icao_genel",
+    "tur": "belge",
+    "genislik_mm": 35,
+    "yukseklik_mm": 45,
+    "bas_mm": [31.5, 36],
+    "bas_hukum": "kural",
+    "bas_tanimi": "tepe_sac_haric",
+    "bas_kaynak_sozu": "crown (top of the head ignoring any hair)",
+    "kullanim_notu": [],
+    "kullanim_durumu": null,
+    "kullanim_tarama": "2026-10-12",
+    "kaynak_url": "https://www.icao.int/Security/FAL/TRIP",
+    "kontrol_tarihi": "2026-10-12",
+    "kaynak_alinti": "Submitted portraits should be 45.0 mm x 35.0 mm (1.77 in x 1.38 in) in dimension. | The crown-to-chin portion of the facial image shall be 70 to 80 per cent of the longest dimension defined for Zone V | with the crown (top of the head ignoring any hair) nearest the top edge of the MRTD"
+  },
+  {
+    "kod": "genel_45x60",
+    "tur": "genel",
+    "genislik_mm": 45,
+    "yukseklik_mm": 60
+  }
+]

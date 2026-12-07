@@ -1,0 +1,366 @@
+{
+  "aciklama": "Gelkansoft ortak lisans test vektorleri. uret_vektorler.py uretir; elle duzenlenmez. Test anahtarlari yalniz test icindir.",
+  "surum": 1,
+  "urun_ayari": {
+    "SITE_KODU": "deneme",
+    "URUN_KODU": 99,
+    "ON_EK": "DN",
+    "KABUL_EDILEN_HAT": 1
+  },
+  "acik_anahtarlar": {
+    "urun": "3170f9c8b03fec3607e2f6c1db70a1b77b40fce30798160a9a38408fd073895e",
+    "etkinlestirme": {
+      "1": "5ffdaaadd80cf08781b5ca10ee4758675f6e505e922253232526aa5530ab5e91"
+    }
+  },
+  "test_ozel_tohumlari_hex": {
+    "urun": "7ef9921a3ee811daae5934f1a71c1495717c3049b04ba05f2884745c9257dfd9",
+    "etkinlestirme": "8bb8330689f0a6af854a596dc011ce4c135b9788a312e119b9741abaa50696a6"
+  },
+  "makine": {
+    "guid": "1B2C3D4E-AAAA-BBBB-CCCC-1234567890AB",
+    "ozet": "571ab10e77f45588267f637f032cdbdfeb5b598d96554d548d54e3bac1693bee",
+    "baska_guid": "99999999-8888-7777-6666-555555555555",
+    "baska_ozet": "2b48461fbec4208a5bd6d35a0e2797b70515ee735c76366ae44f63f7f75d9bb2"
+  },
+  "T0": 1790000000,
+  "anahtarlar": {
+    "gecerli": {
+      "anahtar": "DN-1-MMAADUQEAAAA2AIDSPRCVFJMVYKKQB4I7FHXSVVWHTXTGDLQ7XY5QDZTQCIDKDE44FVIAUUWMD77ONGJTNZZKRNLD5VNH5N2UTQ4TF6R5FIMT5VICTIDCCI",
+      "beklenen": {
+        "lisans_no": 1234,
+        "koltuk": 3,
+        "hat": 1,
+        "verilis": "2026-09-27"
+      }
+    },
+    "satirlara_bolunmus_kucuk": {
+      "anahtar": "dn-1-mmaaduqeaaa\na2aidsprcvfjmvyk\nkqb4i7fhxsvvwhtx\ntgdlq7xy5qdztqci\ndkde44fviauuwmd7\n7ongjtnzzkrnld5v\nnh5n2utq4tf6r5fi\nmt5victidcci \t\r\n",
+      "beklenen": {
+        "lisans_no": 1234,
+        "koltuk": 3,
+        "hat": 1,
+        "verilis": "2026-09-27"
+      }
+    },
+    "kurcalanmis": {
+      "anahtar": "DN-1-MMAADUQEAAAA2AIDSPRCVFJMVYKKQB4I7FHXSVVWHTXTGDLQ7XY5QDZTQCIAKDE44FVIAUUWMD77ONGJTNZZKRNLD5VNH5N2UTQ4TF6R5FIMT5VICTIDCCI",
+      "beklenen": null
+    },
+    "baska_on_ek": {
+      "anahtar": "ZZ-1-MMAADUQEAAAA2AIDSPRCVFJMVYKKQB4I7FHXSVVWHTXTGDLQ7XY5QDZTQCIDKDE44FVIAUUWMD77ONGJTNZZKRNLD5VNH5N2UTQ4TF6R5FIMT5VICTIDCCI",
+      "beklenen": null
+    },
+    "baska_urun_kodu": {
+      "anahtar": "DN-1-MIAADUQEAAAA2AIDHGOI4CUCHDFY66MLOJRPQQNQLLJUXD6N63LS7J3HKSP3G56J5HSCXE2X7IVGBHEU7YLPCLIXD7J43DWVZNYJENNC4LXAYTBCGLXWODQ",
+      "beklenen": null
+    },
+    "yanlis_hat": {
+      "anahtar": "DN-1-MMAAFUQEAAAA2AID36WXWBZXEQI7MMWDDEIMPCU5CAXDFJMU2I6RUU2ESOJDHR2UQKA5SQYVOXR75AIKZER54BTXROI5OWFQLZ57BVMLCHDU4ZJGNMRVGCQ",
+      "beklenen": null
+    },
+    "yabanci_anahtarla_imzali": {
+      "anahtar": "DN-1-MMAADUQEAAAA2AID2QJIKYU3N5QJR4M5JJU22MJAVKDJDPXI3ZSWI4WDTKK65IDSPWP5J7DNTJRASKESU2OIYND2UJLP2GQ7THUOPIP7SHAEEDFAGPAQGAQ",
+      "beklenen": null
+    },
+    "bicim_surumu_2": {
+      "anahtar": "DN-2-MMAADUQEAAAA2AIDSPRCVFJMVYKKQB4I7FHXSVVWHTXTGDLQ7XY5QDZTQCIDKDE44FVIAUUWMD77ONGJTNZZKRNLD5VNH5N2UTQ4TF6R5FIMT5VICTIDCCI",
+      "beklenen": null
+    },
+    "bos": {
+      "anahtar": "",
+      "beklenen": null
+    }
+  },
+  "anahtar_ozeti": {
+    "anahtar": "DN-1-MMAADUQEAAAA2AIDSPRCVFJMVYKKQB4I7FHXSVVWHTXTGDLQ7XY5QDZTQCIDKDE44FVIAUUWMD77ONGJTNZZKRNLD5VNH5N2UTQ4TF6R5FIMT5VICTIDCCI",
+    "ozet": "676c37b91696fdf687261e7a356f1a74"
+  },
+  "belge_verisi_gecerli": {
+    "k": 1,
+    "u": "deneme",
+    "a": "676c37b91696fdf687261e7a356f1a74",
+    "m": "571ab10e77f45588267f637f032cdbdfeb5b598d96554d548d54e3bac1693bee",
+    "v": 1790000000,
+    "y": 1792592000,
+    "b": 1795184000
+  },
+  "belgeler": {
+    "gecerli": {
+      "belge": "GA-1-PMRGCIR2EI3DONTDGM3WEOJRGY4TMZTEMY3DQNZSGYYWKN3BGM2TMZRRME3TIIRMEJRCEORRG44TKMJYGQYDAMBMEJVSEORRFQRG2IR2EI2TOMLBMIYTAZJXG5TDINJVHA4DENRXMY3DGN3GGAZTEY3EMJSGMZLCGVRDKOJYMQ4TMNJVGRSDKNBYMQ2TIZJTMJQWGMJWHEZWEZLFEIWCE5JCHIRGIZLOMVWWKIRMEJ3CEORRG44TAMBQGAYDAMBMEJ4SEORRG44TENJZGIYDAMD5-MTVMQPB6H4BVG46W6YC45HGCNEIFPWAJNZPDRY3W62SXBWFBCQPEFHJJJ3JSKSVPAHL5B3XSXNYJOHS7H4XQNQ5INDPQI7VLCVSF4CI",
+      "imza_gecerli": true
+    },
+    "baska_makine": {
+      "belge": "GA-1-PMRGCIR2EI3DONTDGM3WEOJRGY4TMZTEMY3DQNZSGYYWKN3BGM2TMZRRME3TIIRMEJRCEORRG44TKMJYGQYDAMBMEJVSEORRFQRG2IR2EIZGENBYGQ3DCZTCMVRTIMRQHBQTKYTEGZSDGNLBGBSTENZZG5RDOMBVGE2WKZJXGM2WGNZWGM3DMYLFGQ2GMNRTMY3WMNZVMQ4WEYRSEIWCE5JCHIRGIZLOMVWWKIRMEJ3CEORRG44TAMBQGAYDAMBMEJ4SEORRG44TENJZGIYDAMD5-ZJIIKTZET7TWDLVJGVFB22FO5D7L5RMBPHT4BXMMO3KR47UAIF5QU3JZ5VE5C2H4KHXNUCFLUYWCPGPQ66APRMSAVF5AZNX26MVPECQ",
+      "imza_gecerli": true
+    },
+    "baska_urun": {
+      "belge": "GA-1-PMRGCIR2EI3DONTDGM3WEOJRGY4TMZTEMY3DQNZSGYYWKN3BGM2TMZRRME3TIIRMEJRCEORRG44TKMJYGQYDAMBMEJVSEORRFQRG2IR2EI2TOMLBMIYTAZJXG5TDINJVHA4DENRXMY3DGN3GGAZTEY3EMJSGMZLCGVRDKOJYMQ4TMNJVGRSDKNBYMQ2TIZJTMJQWGMJWHEZWEZLFEIWCE5JCHIRGEYLTNNQSELBCOYRDUMJXHEYDAMBQGAYDALBCPERDUMJXHEZDKOJSGAYDA7I-2DJIQ6BWB7QLK3YH6LDUGBDERMGNMV5KH63CK7354LLVKEESBTTC7MNJPWQJO65LLMZSLD2IXEKVHYVZTJB3I3FY75MJ3LVWN7KH6AQ",
+      "imza_gecerli": true
+    },
+    "baska_anahtar_ozeti": {
+      "belge": "GA-1-PMRGCIR2EIYDAMBQGAYDAMBQGAYDAMBQGAYDAMBQGAYDAMBQGAYDAMBQGAYDAIRMEJRCEORRG44TKMJYGQYDAMBMEJVSEORRFQRG2IR2EI2TOMLBMIYTAZJXG5TDINJVHA4DENRXMY3DGN3GGAZTEY3EMJSGMZLCGVRDKOJYMQ4TMNJVGRSDKNBYMQ2TIZJTMJQWGMJWHEZWEZLFEIWCE5JCHIRGIZLOMVWWKIRMEJ3CEORRG44TAMBQGAYDAMBMEJ4SEORRG44TENJZGIYDAMD5-XKH33WAKLU5UXWS2MB76LSPZFZO2WIQDBO4VHMTRA3PYBTHZHU3MCAI62IQBDZWYYVTTCTPDZCESTPO62DZV5TVGA6B7A2Z4PCCKQBI",
+      "imza_gecerli": true
+    },
+    "yabanci_anahtarla_imzali": {
+      "belge": "GA-1-PMRGCIR2EI3DONTDGM3WEOJRGY4TMZTEMY3DQNZSGYYWKN3BGM2TMZRRME3TIIRMEJRCEORRG44TKMJYGQYDAMBMEJVSEORRFQRG2IR2EI2TOMLBMIYTAZJXG5TDINJVHA4DENRXMY3DGN3GGAZTEY3EMJSGMZLCGVRDKOJYMQ4TMNJVGRSDKNBYMQ2TIZJTMJQWGMJWHEZWEZLFEIWCE5JCHIRGIZLOMVWWKIRMEJ3CEORRG44TAMBQGAYDAMBMEJ4SEORRG44TENJZGIYDAMD5-D3YCSKEM5VHH2XEYQWV5OFVQ7IZZ4GAGM4VV4ORGQLMPRXM7RKJ2JLVBXJODRVEKDTUIETOZ3BHW6APHBTREPZJ7Y6XZ54CX5643MDI",
+      "imza_gecerli": false
+    },
+    "k_uyusmuyor": {
+      "belge": "GA-1-PMRGCIR2EI3DONTDGM3WEOJRGY4TMZTEMY3DQNZSGYYWKN3BGM2TMZRRME3TIIRMEJRCEORRG44TKMJYGQYDAMBMEJVSEORSFQRG2IR2EI2TOMLBMIYTAZJXG5TDINJVHA4DENRXMY3DGN3GGAZTEY3EMJSGMZLCGVRDKOJYMQ4TMNJVGRSDKNBYMQ2TIZJTMJQWGMJWHEZWEZLFEIWCE5JCHIRGIZLOMVWWKIRMEJ3CEORRG44TAMBQGAYDAMBMEJ4SEORRG44TENJZGIYDAMD5-EZLVISSE3UFPF537FRFXAKTGTNU6YV45IR7YUMI34PAPNKSAOJGXAPEETA7GZWXLIBUO7F5NYE4N76T6OWZXIJWASATMLLSYJUAXYCA",
+      "imza_gecerli": false
+    },
+    "eksik_alan": {
+      "belge": "GA-1-PMRGCIR2EI3DONTDGM3WEOJRGY4TMZTEMY3DQNZSGYYWKN3BGM2TMZRRME3TIIRMEJRCEORRG44TKMJYGQYDAMBMEJVSEORRFQRG2IR2EI2TOMLBMIYTAZJXG5TDINJVHA4DENRXMY3DGN3GGAZTEY3EMJSGMZLCGVRDKOJYMQ4TMNJVGRSDKNBYMQ2TIZJTMJQWGMJWHEZWEZLFEIWCE5JCHIRGIZLOMVWWKIRMEJ3CEORRG44TAMBQGAYDAMD5-E3KO5Q24MS7EUSKLTMZRFJWUL2RW3CPB2TANWP6E5ORFEBD7U2MUGKOOUA63WR5Q26ZTCEG223LNKPJ3BMQ3FJZLYAL2IJYHSELKACY",
+      "imza_gecerli": false
+    },
+    "kurcalanmis_veri": {
+      "belge": "GA-1-PMRGCIR2EI3DONTDGM3WEOJRGY4TMZTEMY3DQNZSGYYWKN3BGM2TMZRRME3TIIRMEJRCEORRHA3TMMZRGM3DAMBMEJVSEORRFQRG2IR2EI2TOMLBMIYTAZJXG5TDINJVHA4DENRXMY3DGN3GGAZTEY3EMJSGMZLCGVRDKOJYMQ4TMNJVGRSDKNBYMQ2TIZJTMJQWGMJWHEZWEZLFEIWCE5JCHIRGIZLOMVWWKIRMEJ3CEORRG44TAMBQGAYDAMBMEJ4SEORRG44TENJZGIYDAMD5-MTVMQPB6H4BVG46W6YC45HGCNEIFPWAJNZPDRY3W62SXBWFBCQPEFHJJJ3JSKSVPAHL5B3XSXNYJOHS7H4XQNQ5INDPQI7VLCVSF4CI",
+      "imza_gecerli": false
+    },
+    "bicim_yanlis": {
+      "belge": "GA-2-PMRGCIR2EI3DONTDGM3WEOJRGY4TMZTEMY3DQNZSGYYWKN3BGM2TMZRRME3TIIRMEJRCEORRG44TKMJYGQYDAMBMEJVSEORRFQRG2IR2EI2TOMLBMIYTAZJXG5TDINJVHA4DENRXMY3DGN3GGAZTEY3EMJSGMZLCGVRDKOJYMQ4TMNJVGRSDKNBYMQ2TIZJTMJQWGMJWHEZWEZLFEIWCE5JCHIRGIZLOMVWWKIRMEJ3CEORRG44TAMBQGAYDAMBMEJ4SEORRG44TENJZGIYDAMD5-MTVMQPB6H4BVG46W6YC45HGCNEIFPWAJNZPDRY3W62SXBWFBCQPEFHJJJ3JSKSVPAHL5B3XSXNYJOHS7H4XQNQ5INDPQI7VLCVSF4CI",
+      "imza_gecerli": false
+    }
+  },
+  "durumlar": [
+    {
+      "ad": "gelistirici_kaynaktan",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": false,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "gelistirici",
+      "yenile": false
+    },
+    {
+      "ad": "butunluk_bozuk",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": false,
+      "anahtarlar_bos": false,
+      "beklenen": "butunluk_bozuk",
+      "yenile": false
+    },
+    {
+      "ad": "ucretsiz",
+      "anahtar": "bos",
+      "belge": "",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "ucretsiz",
+      "yenile": false
+    },
+    {
+      "ad": "yapilandirilmamis",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": true,
+      "beklenen": "yapilandirilmamis",
+      "yenile": false
+    },
+    {
+      "ad": "anahtar_gecersiz",
+      "anahtar": "kurcalanmis",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "anahtar_gecersiz",
+      "yenile": false
+    },
+    {
+      "ad": "makine_okunamadi",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "makine_okunamadi",
+      "yenile": false
+    },
+    {
+      "ad": "reddedildi_iade",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "iade",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "reddedildi",
+      "yenile": false
+    },
+    {
+      "ad": "belge_yok",
+      "anahtar": "gecerli",
+      "belge": "",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "bekliyor",
+      "yenile": false
+    },
+    {
+      "ad": "baska_makinenin_belgesi",
+      "anahtar": "gecerli",
+      "belge": "baska_makine",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "bekliyor",
+      "yenile": false
+    },
+    {
+      "ad": "baska_urunun_belgesi",
+      "anahtar": "gecerli",
+      "belge": "baska_urun",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "bekliyor",
+      "yenile": false
+    },
+    {
+      "ad": "baska_anahtarin_belgesi",
+      "anahtar": "gecerli",
+      "belge": "baska_anahtar_ozeti",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "bekliyor",
+      "yenile": false
+    },
+    {
+      "ad": "sahte_belge",
+      "anahtar": "gecerli",
+      "belge": "yabanci_anahtarla_imzali",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "bekliyor",
+      "yenile": false
+    },
+    {
+      "ad": "pro",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "pro",
+      "yenile": false
+    },
+    {
+      "ad": "pro_satirlara_bolunmus_anahtar",
+      "anahtar": "satirlara_bolunmus_kucuk",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "pro",
+      "yenile": false
+    },
+    {
+      "ad": "pro_yenileme_zamani",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1792678400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "pro",
+      "yenile": true
+    },
+    {
+      "ad": "suresi_doldu",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 0,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1795270400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "suresi_doldu",
+      "yenile": true
+    },
+    {
+      "ad": "saat_geri_alinmis",
+      "anahtar": "gecerli",
+      "belge": "gecerli",
+      "son_zaman": 1795270400,
+      "red": "",
+      "makine": "vektor",
+      "simdi": 1790086400,
+      "derlenmis": true,
+      "butunluk": true,
+      "anahtarlar_bos": false,
+      "beklenen": "suresi_doldu",
+      "yenile": true
+    }
+  ]
+}

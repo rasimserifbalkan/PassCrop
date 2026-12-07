@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PassCrop for the Microsoft Store. araclar/msix.py fills it in and packs the signed, smoke-tested Nuitka program
+     folder; the Version placeholder becomes SURUM + a fourth part 0. The identity is the reservation in Partner Center (proje.md, identity
+     table) and never changes: Name "GelkanSoft.PassCrop", Publisher of the account, Package Family Name
+     GelkanSoft.PassCrop_795sycc9y81sr, Store ID 9PFQWM18DTRQ. For a local trial msix.py registers the layout under
+     the test name "GelkanSoft.PassCrop.Yerel" instead (a local registration under the Store identity would collide
+     with the Store version installed later).
+     The Store signs the package after certification. The program does not run in the background: no start-up task,
+     no execution alias. No file type association: it only opens the photos the user picks. -->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  <Identity Name="GelkanSoft.PassCrop"
+            Publisher="CN=CD6574DC-1CF2-482E-84CF-C82CF6F207C2"
+            Version="{SURUM}"
+            ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>PassCrop</DisplayName>
+    <PublisherDisplayName>Gelkansoft</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-us" />
+    <Resource Language="tr-tr" />
+  </Resources>
+
+  <Applications>
+    <Application Id="PassCrop" Executable="PassCrop.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="PassCrop"
+                          Description="Crops ID photos to the size of a document and lays out print sheets, offline"
+                          BackgroundColor="transparent"
+                          Square150x150Logo="Assets\Square150x150Logo.png"
+                          Square44x44Logo="Assets\Square44x44Logo.png" />
+      <Extensions>
+        <!-- 5.16.5: the one-click activation link of the key e-mail; it only fills in the Licence window -->
+        <uap:Extension Category="windows.protocol">
+          <uap:Protocol Name="gelkansoft-passcrop">
+            <uap:DisplayName>PassCrop</uap:DisplayName>
+          </uap:Protocol>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <!-- only the licence server, and only when the user enters a Pro key (lisansvekoruma.md, "Ag") -->
+    <Capability Name="internetClient" />
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>
