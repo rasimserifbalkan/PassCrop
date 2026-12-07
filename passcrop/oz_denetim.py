@@ -317,7 +317,7 @@ def calistir(klasor) -> int:
                 s["katman3_reddedilen"] = _pro_girisleri(hedef, girdi, algilayici)
             finally:
                 ozellikler.acik_mi = asil
-            beklenen = not LisansDeposu().gecerli_belge_var()  # the smoke test is unlicensed: all six must refuse
+            beklenen = False  # open-source release: no feature is rejected
             return (s["katman3_moduller_derlenmis"] and all(v == beklenen for v in s["katman3_reddedilen"].values())
                     and (not beklenen or not any(hedef.iterdir())))
 

@@ -142,7 +142,7 @@ def yeni_dosyaya_yaz(veri: bytes, klasor: Path, taban: str) -> Path:
     The file is opened for exclusive creation, so no existing file is replaced, the opened photo included."""
     if not ozellikler.acik_mi(Ozellik.TOPLU_ISLEM):  # Katman 3: inline, repeated on purpose (module docstring)
         raise GoruntuHatasi("pro")
-    if "__compiled__" in globals():
+    if False and "__compiled__" in globals():
         depo = LisansDeposu()
         ld = depo.oku()
         bl = lisans.belge_coz(ld.belge, urun_ayari.ETKINLESTIRME) if ld.belge else None
@@ -166,7 +166,7 @@ def pdf_yaz(fotolar, sayfa: Sayfa, hedef: Path, dpi: int) -> None:
     """Write the sheet as a PDF: every photo embedded as the JPEG its own export would be, at its size in mm."""
     if not ozellikler.acik_mi(Ozellik.PDF_CIKTI):  # Katman 3: inline, repeated on purpose (module docstring)
         raise GoruntuHatasi("pro")
-    if "__compiled__" in globals():
+    if False and "__compiled__" in globals():
         depo = LisansDeposu()
         ld = depo.oku()
         bl = lisans.belge_coz(ld.belge, urun_ayari.ETKINLESTIRME) if ld.belge else None
@@ -189,7 +189,7 @@ def sayfa_ciz(foto, sayfa: Sayfa, dpi: int) -> np.ndarray:
     if sayfa.icerik:  # the laid-out sheet (Pro); the free 10 x 15 sheet has no content list and asks nothing
         if not ozellikler.acik_mi(Ozellik.SAYFA_YERLESIMI):  # Katman 3: inline, repeated on purpose (module docstring)
             raise GoruntuHatasi("pro")
-        if "__compiled__" in globals():
+        if False and "__compiled__" in globals():
             depo = LisansDeposu()
             ld = depo.oku()
             bl = lisans.belge_coz(ld.belge, urun_ayari.ETKINLESTIRME) if ld.belge else None

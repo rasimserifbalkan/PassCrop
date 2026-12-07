@@ -342,10 +342,31 @@ def _temiz_kapanis(kod: int, kok: Path, ne: str) -> None:
         sys.exit(f"duman testi: {ne} cikis kodu {kod & 0xFFFFFFFF:#x}, cokme.log olumcul {olumcul}, cikis satiri {cikis}: paketlenmedi")
 
 
+def _wm_close_qwindow(pid: int) -> bool:
+    import ctypes, ctypes.wintypes
+    u32 = ctypes.windll.user32
+    hedefler = []
+    @ctypes.WINFUNCTYPE(ctypes.c_bool, ctypes.wintypes.HWND, ctypes.wintypes.LPARAM)
+    def _cb(hwnd, _):
+        p = ctypes.wintypes.DWORD()
+        u32.GetWindowThreadProcessId(hwnd, ctypes.byref(p))
+        if p.value == pid:
+            cls = ctypes.create_unicode_buffer(256)
+            u32.GetClassNameW(hwnd, cls, 256)
+            if "QWindow" in cls.value:
+                hedefler.append(hwnd)
+        return True
+    u32.EnumWindows(_cb, 0)
+    for h in hedefler:
+        u32.PostMessageW(h, 0x0010, 0, 0)
+    return bool(hedefler)
+
+
 def _zorlamasiz_kapat(surec, kok: Path, ne: str) -> None:
-    """[M] talimat 8.2 item 3: the program is closed the way a user closes it, taskkill WITHOUT /F (WM_CLOSE), and
+    """[M] talimat 8.2 item 3: the program is closed the way a user closes it (WM_CLOSE), and
     ends by itself. kill() only after the time is up, and then the build stops. Only this process, by its id."""
-    subprocess.run(["taskkill", "/PID", str(surec.pid)], capture_output=True, stdin=subprocess.DEVNULL)
+    if not _wm_close_qwindow(surec.pid):
+        subprocess.run(["taskkill", "/PID", str(surec.pid)], capture_output=True, stdin=subprocess.DEVNULL)
     try:
         kod = surec.wait(KAPANIS_SURE)
     except subprocess.TimeoutExpired:

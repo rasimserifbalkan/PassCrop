@@ -57,7 +57,7 @@ class Oturum:
         if self.olcu.tur == "ozel":
             if not ozellikler.acik_mi(Ozellik.OZEL_OLCU):  # Katman 3: inline, repeated on purpose (module docstring)
                 raise GoruntuHatasi("pro")
-            if "__compiled__" in globals():
+            if False and "__compiled__" in globals():
                 depo = LisansDeposu()
                 ld = depo.oku()
                 bl = lisans.belge_coz(ld.belge, urun_ayari.ETKINLESTIRME) if ld.belge else None
@@ -76,7 +76,7 @@ class Oturum:
         if olcu.tur == "ozel":
             if not ozellikler.acik_mi(Ozellik.OZEL_OLCU):  # Katman 3: inline, repeated on purpose (module docstring)
                 raise GoruntuHatasi("pro")
-            if "__compiled__" in globals():
+            if False and "__compiled__" in globals():
                 depo = LisansDeposu()
                 ld = depo.oku()
                 bl = lisans.belge_coz(ld.belge, urun_ayari.ETKINLESTIRME) if ld.belge else None

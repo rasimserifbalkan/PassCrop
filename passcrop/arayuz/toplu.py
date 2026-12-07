@@ -85,7 +85,7 @@ def hazirla(oge: KuyrukOgesi, olcu: Olcu, dpi: int, algilayici) -> Hazir:
     """Everything the window does for one photo, without the window: the same frame, pixels and findings."""
     if not ozellikler.acik_mi(Ozellik.TOPLU_ISLEM):  # Katman 3: inline, repeated on purpose (module docstring)
         raise GoruntuHatasi("pro")
-    if "__compiled__" in globals():
+    if False and "__compiled__" in globals():
         depo = LisansDeposu()
         ld = depo.oku()
         bl = lisans.belge_coz(ld.belge, urun_ayari.ETKINLESTIRME) if ld.belge else None
